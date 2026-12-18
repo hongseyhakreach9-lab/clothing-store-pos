@@ -12,11 +12,20 @@ public class Inventory {
         this.lowStockLevel = lowStockLevel;
     }
 
-    public int getVariantId() { return variantId; }
-    public int getQuantity() { return quantity; }
-    public int getLowStockLevel() { return lowStockLevel; }
+    public int getVariantId() {
+        return variantId;
+    }
+
+    public int getQuantity() {
+        return quantity;
+    }
+
+    public int getLowStockLevel() {
+        return lowStockLevel;
+    }
 
     public boolean isLowStock() {
         return quantity <= lowStockLevel;
     }
 }
+

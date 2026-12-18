@@ -8,10 +8,12 @@ import javax.swing.BorderFactory;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
+import javax.swing.JTabbedPane;
 import javax.swing.SwingConstants;
 import javax.swing.SwingUtilities;
 
 import com.formdev.flatlaf.FlatLightLaf;
+import com.pos.view.product.ProductManagementPanel;
 
 public class Main {
 
@@ -27,8 +29,11 @@ public class Main {
             frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
             frame.setLocationRelativeTo(null);
 
-            JPanel panel = new JPanel(new BorderLayout(10, 10));
-            panel.setBorder(
+            JTabbedPane tabs = new JTabbedPane();
+
+            JPanel homePanel = new JPanel(new BorderLayout(10, 10));
+
+            homePanel.setBorder(
                 BorderFactory.createEmptyBorder(30, 30, 30, 30)
             );
 
@@ -44,14 +49,24 @@ public class Main {
                 SwingConstants.CENTER
             );
 
-            subtitle.setFont(new Font("SansSerif", Font.PLAIN, 16));
+            subtitle.setFont(
+                new Font("SansSerif", Font.PLAIN, 16)
+            );
 
-            panel.add(title, BorderLayout.CENTER);
-            panel.add(subtitle, BorderLayout.SOUTH);
+            homePanel.add(title, BorderLayout.CENTER);
+            homePanel.add(subtitle, BorderLayout.SOUTH);
 
-            frame.add(panel);
+            tabs.addTab("Home", homePanel);
+
+            tabs.addTab(
+                "Product Management",
+                new ProductManagementPanel()
+            );
+
+            frame.add(tabs);
             frame.setVisible(true);
         });
     }
 }
+
 

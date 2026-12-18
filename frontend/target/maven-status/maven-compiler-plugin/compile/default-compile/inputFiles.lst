@@ -1,2 +1,14 @@
+/home/yi/Desktop/clothing-store-pos/frontend/src/main/java/com/pos/DatabaseTest.java
 /home/yi/Desktop/clothing-store-pos/frontend/src/main/java/com/pos/Main.java
+/home/yi/Desktop/clothing-store-pos/frontend/src/main/java/com/pos/config/DatabaseConnection.java
+/home/yi/Desktop/clothing-store-pos/frontend/src/main/java/com/pos/dao/CategoryDAO.java
+/home/yi/Desktop/clothing-store-pos/frontend/src/main/java/com/pos/dao/InventoryDAO.java
+/home/yi/Desktop/clothing-store-pos/frontend/src/main/java/com/pos/dao/ProductDAO.java
+/home/yi/Desktop/clothing-store-pos/frontend/src/main/java/com/pos/dao/ProductVariantDAO.java
+/home/yi/Desktop/clothing-store-pos/frontend/src/main/java/com/pos/dao/StockInDAO.java
+/home/yi/Desktop/clothing-store-pos/frontend/src/main/java/com/pos/model/Category.java
+/home/yi/Desktop/clothing-store-pos/frontend/src/main/java/com/pos/model/Inventory.java
 /home/yi/Desktop/clothing-store-pos/frontend/src/main/java/com/pos/model/Product.java
+/home/yi/Desktop/clothing-store-pos/frontend/src/main/java/com/pos/model/ProductVariant.java
+/home/yi/Desktop/clothing-store-pos/frontend/src/main/java/com/pos/model/StockIn.java
+/home/yi/Desktop/clothing-store-pos/frontend/src/main/java/com/pos/view/product/ProductManagementPanel.java

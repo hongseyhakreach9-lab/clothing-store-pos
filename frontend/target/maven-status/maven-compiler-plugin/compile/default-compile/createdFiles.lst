@@ -1,2 +1,16 @@
-com/pos/model/Product.class
+com/pos/model/Category.class
+com/pos/model/StockIn.class
+com/pos/config/DatabaseConnection.class
 com/pos/Main.class
+com/pos/dao/StockInDAO.class
+com/pos/model/Product.class
+com/pos/model/Inventory.class
+com/pos/dao/ProductVariantDAO.class
+com/pos/model/ProductVariant.class
+com/pos/view/product/ProductManagementPanel$2.class
+com/pos/dao/InventoryDAO.class
+com/pos/DatabaseTest.class
+com/pos/dao/CategoryDAO.class
+com/pos/dao/ProductDAO.class
+com/pos/view/product/ProductManagementPanel$1.class
+com/pos/view/product/ProductManagementPanel.class
